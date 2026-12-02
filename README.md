@@ -1,3 +1,4 @@
+> **NTU Garage@EEE Workshop Material** — Used as a hands-on Git & GitHub onboarding sandbox while mentoring incoming engineering freshmen as a Committee Member at [Garage@EEE, Nanyang Technological University](https://www.ntu.edu.sg/eee/student-life/garage@eee).
 <header>
 
 <!--
